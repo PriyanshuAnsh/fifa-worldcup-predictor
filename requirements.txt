@@ -1,0 +1,9 @@
+# Core — required to run predict.py, evaluate.py, and wc_model.py
+pandas>=2.0
+numpy>=1.24
+scikit-learn>=1.3
+
+# Optional — only needed to open/run the Jupyter notebook
+jupyter>=1.0
+notebook>=7.0
+matplotlib>=3.7

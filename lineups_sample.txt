@@ -1,0 +1,35 @@
+# Lineup input for the World Cup match predictor.
+# Format:
+#   - One optional venue line:  "# Venue: neutral"  or  "# Venue: home"  (home = first team plays at home)
+#   - A [Team Name] header, then the 11 starting players (one name per line)
+#   - A second [Team Name] header, then its 11 starting players
+# Player names are matched against the FC26 database; "F. Lastname" or full name both work.
+# Lines starting with # are comments/ignored.
+
+# Venue: neutral
+
+[Argentina]
+E. Martínez
+N. Molina
+C. Romero
+L. Martínez Quarta
+N. Tagliafico
+R. De Paul
+E. Fernández
+A. Mac Allister
+L. Messi
+J. Alvarez
+A. Di María
+
+[France]
+M. Maignan
+J. Kounde
+W. Saliba
+D. Upamecano
+T. Hernandez
+A. Tchouameni
+E. Camavinga
+A. Griezmann
+K. Mbappé
+O. Dembélé
+M. Thuram

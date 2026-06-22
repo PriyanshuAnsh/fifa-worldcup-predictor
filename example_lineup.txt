@@ -1,0 +1,41 @@
+# ============================================================
+# EXAMPLE LINEUP INPUT  ->  run:  python predict.py example_lineup.txt
+# ============================================================
+# How to fill this in:
+#   1. (optional) Venue line:  "# Venue: neutral"  or  "# Venue: home"
+#        - neutral = no home advantage (typical World Cup knockout)
+#        - home    = the FIRST team listed plays at home
+#   2. A [Team Name] header, then that team's 11 starting players (one per line).
+#   3. A second [Team Name] header, then its 11 starting players.
+# Notes:
+#   - Names are matched to the player database; "F. Lastname" or full name both work.
+#   - Lines starting with '#' and blank lines are ignored.
+# ============================================================
+
+# Venue: neutral
+
+[Brazil]
+Alisson
+Danilo
+Marquinhos
+Gabriel Magalhães
+Carlos Augusto
+Bruno Guimarães
+Lucas Paquetá
+Rodrygo
+Vinícius Jr
+Raphinha
+Endrick
+
+[England]
+J. Pickford
+K. Walker
+J. Stones
+M. Guéhi
+L. Shaw
+D. Rice
+J. Bellingham
+B. Saka
+P. Foden
+C. Palmer
+H. Kane
